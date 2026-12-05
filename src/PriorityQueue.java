@@ -53,7 +53,7 @@ public class PriorityQueue implements PQA5 {
         return (parentIndex * 2) + 2;
     }
 
-    private int getleftChild(int parentIndex) {
+    private int getLeftChild(int parentIndex) {
         return (parentIndex * 2) + 1;
     }
 
@@ -118,7 +118,7 @@ public class PriorityQueue implements PQA5 {
         int right;
         int largest;
 
-        left = getleftChild(curr);
+        left = getLeftChild(curr);
         right = getRightChild(curr);
         largest = curr;
 
