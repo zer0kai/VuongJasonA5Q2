@@ -17,7 +17,7 @@ public class PriorityQueue implements PQA5 {
             size = DEFAULT_SIZE;
             heap = new int[DEFAULT_SIZE];
         } else if (numEntries == size) {
-            upSize();
+            heap = upSize();
         }
 
         heap[endKey] = priority;
@@ -90,7 +90,6 @@ public class PriorityQueue implements PQA5 {
 
         if (getLoadFactor() <= 25) {
             heap = downSize();
-            System.out.println("new size " + size);
         }
 
         return max;
