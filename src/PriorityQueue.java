@@ -142,6 +142,8 @@ public class PriorityQueue implements PQA5 {
 
     @Override
     public void printArray() {
+        System.out.println("The current array length is " + size
+                + "\nContends: ");
         for (int i = 0; i < numEntries; i++) {
             System.out.print(heap[i]);
             if (i != numEntries - 1) {

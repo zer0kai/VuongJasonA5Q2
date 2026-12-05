@@ -2,23 +2,13 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-
         PriorityQueue priorityQueue = new PriorityQueue();
 
-        priorityQueue.insert(1);
-
-        priorityQueue.insert(2);
-
-        priorityQueue.insert(3);
-        priorityQueue.insert(4);
+        priorityQueue.insert(10);
+        priorityQueue.insert(20);
         priorityQueue.insert(5);
-        priorityQueue.insert(6);
-        priorityQueue.insert(7);
+        priorityQueue.insert(30);
+        priorityQueue.insert(15);
         priorityQueue.printArray();
-
-        while (!priorityQueue.isEmpty()) {
-            System.out.println(priorityQueue.retrieveMax());
-        }
-
     }
 }
