@@ -27,18 +27,6 @@ public class PriorityQueue implements PQA5 {
         numEntries++;
     }
 
-    private void recursiveBubbleUp(int index) {
-        if (index > 0) {
-            int parent = getParent(index);
-
-            if (heap[index] > heap[parent]) {
-                swap(index, parent);
-
-                recursiveBubbleUp(parent);
-            }
-        }
-    }
-
     private void bubbleUp(int index) {
         while (heap[index] > heap[getParent(index)] && index > 0) {
             int parent = getParent(index);
