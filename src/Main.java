@@ -8,7 +8,19 @@ public class Main {
         priorityQueue.insert(20);
         priorityQueue.insert(5);
         priorityQueue.insert(30);
+        priorityQueue.insert(30);
+        priorityQueue.insert(30);
+        priorityQueue.insert(30);
+        priorityQueue.insert(30);
+        priorityQueue.insert(30);
+        priorityQueue.insert(30);
+        priorityQueue.insert(30);
         priorityQueue.insert(15);
         priorityQueue.printArray();
+
+        while (!priorityQueue.isEmpty()) {
+            System.out.println("get: " + priorityQueue.retrieveMax());
+            priorityQueue.printArray();
+        }
     }
 }
